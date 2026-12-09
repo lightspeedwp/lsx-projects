@@ -48,7 +48,7 @@
     "minimist": "^1.2.5",
     "node-sass": "^8.0.0",
     "set-value": "^4.0.0",
-    "shelljs": "^0.8.4",
+    "shelljs": "^0.10.0",
     "sshpk": "^1.16.1",
     "tough-cookie": "^4.0.0"
   }
