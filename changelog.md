@@ -2,9 +2,14 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Bumped phpunit/phpunit to 13.5.4 (dev tooling)
+
 ### Security
 
 - Bumped wp-coding-standards/wpcs to patch GHSA-3pwp-g2mj-5p3v
+- Bumped composer/installers to 2.4.0 to patch GHSA-cq4x-wmwc-7frq (path traversal)
 
 ## [[2.0.0]] - In development
 
